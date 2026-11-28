@@ -97,6 +97,7 @@ Below is a curated comparison of leading commercial SaaS and hosted platforms, s
 - **[PromptBench](https://github.com/microsoft/PromptBench)** [<img src="https://img.shields.io/github/stars/microsoft/PromptBench?style=social&color=white" alt="GitHub_Stars"/>](https://github.com/microsoft/PromptBench/stargazers) — Microsoft evaluation framework for benchmarking prompt robustness and adversarial attack resistance.
 - **[OpenLit](https://github.com/openlit/openlit)** [<img src="https://img.shields.io/github/stars/openlit/openlit?style=social&color=white" alt="GitHub_Stars"/>](https://github.com/openlit/openlit/stargazers) — Open-source OpenTelemetry-native LLM observability platform for monitoring prompts, token usage, and costs.
 - **[Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)** [<img src="https://img.shields.io/github/stars/UKGovernmentBEIS/inspect_ai?style=social&color=white" alt="GitHub_Stars"/>](https://github.com/UKGovernmentBEIS/inspect_ai/stargazers) — AI Safety Institute framework for evaluating LLM agent capabilities, prompt behaviors, and tool use.
+- **[PromptLedger](https://github.com/Ertugrulmutlu/promptledger)** [<img src="https://img.shields.io/github/stars/Ertugrulmutlu/promptledger?style=social&color=white" alt="GitHub_Stars"/>](https://github.com/Ertugrulmutlu/promptledger/stargazers) — Open-source, local-first prompt lifecycle management platform with version control, evaluation tracking, regression gates, release management, and an extensible plugin SDK.
 
 ---
 
